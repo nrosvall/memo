@@ -343,7 +343,7 @@ static int add_notes_from_stdin()
 	int length = 128;
 	char *buffer = NULL;
 	int count = 0;
-	char ch;
+	int ch;
 	char *line = NULL;
 
 	if ((buffer = malloc(sizeof(char) * length)) == NULL) {
@@ -408,7 +408,7 @@ static char *read_file_line(FILE *fp)
 
 	int count = 0;
 
-	char ch = getc(fp);
+	int ch = getc(fp);
 
        /* Read char by char until the end of the line.
 	* and allocate memory as needed.
